@@ -1,0 +1,49 @@
+# Secrets - NEVER COMMIT
+secrets.json
+*.secret
+.env
+.env.*
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Node/Bun
+node_modules/
+bun.lock
+package-lock.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Debug files
+src/python/debug*.py
+src/python/api*.py
+src/python/list*.py
+src/python/check*.py

@@ -1,0 +1,16 @@
+{
+    "bindings": [
+        { "label": "A", "action": "goto_dashboard", "target": "DASHBOARD" },
+        { "label": "B", "action": "goto_settings", "target": "SETTINGS" },
+        { "label": "X", "action": "quit", "target": "QUIT" },
+        { "label": "S", "action": "sync_local", "target": null },
+        { "label": "L", "action": "load_remote", "target": null },
+        { "label": "D", "action": "save_draft", "target": null },
+        { "label": "V", "action": "preview", "target": null },
+        { "label": "P", "action": "publish", "target": null }
+    ],
+    "stateTransitions": {
+        "DASHBOARD": { "A": "DASHBOARD", "B": "SETTINGS", "X": "QUIT" },
+        "SETTINGS": { "A": "DASHBOARD", "B": "SETTINGS", "X": "QUIT" }
+    }
+}

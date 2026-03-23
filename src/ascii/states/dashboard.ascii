@@ -1,0 +1,26 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║  SUBSTACK UPLINK TERMINAL                                  v{{app_version}}   ║
+╠══════════════════════════════════════════════════════════════════════════════╣
+║  [A] Dashboard  [B] Settings  [X] Quit                                      ║
+╠══════════════════════════════════════════════════════════════════════════════╣
+║                                                                             ║
+║  STATUS: {{app_status}}                                                     ║
+║                                                                             ║
+║  LOCAL WORKSPACE                         REMOTE DRAFTS                      ║
+║  ───────────────                         ─────────────                      ║
+║  File: {{current_file}}                  1. {{draft_1}} [E]                 ║
+║  Size: {{file_size}}                     2. {{draft_2}} [E]                 ║
+║  Img : {{img_count}} detected            3. {{draft_3}} [E]                 ║
+║                                                                             ║
+║  [S] Sync Local to Draft                 [L] Load Remote Draft              ║
+║                                                                             ║
+╠══════════════════════════════════════════════════════════════════════════════╣
+║                                                                             ║
+║  PUBLISHING BAY                                                             ║
+║  ──────────────                                                             ║
+║  Target: {{target_name}}                                                    ║
+║  Title : {{target_title}}                                                   ║
+║                                                                             ║
+║  [D] Save as Draft         [V] Preview Link        [P] EXECUTE PUBLISH      ║
+║                                                                             ║
+╚══════════════════════════════════════════════════════════════════════════════╝
